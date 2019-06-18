@@ -1,1 +1,39 @@
-Welcome to the prompts wiki!
+<p align="center">
+  <img src="https://github.com/terkelg/prompts/raw/master/prompts.png" alt="Prompts" width="500" />
+</p>
+
+<h1 align="center">❯ Prompts</h1>
+
+<p align="center">
+  <a href="https://npmjs.org/package/prompts">
+    <img src="https://img.shields.io/npm/v/prompts.svg" alt="version" />
+  </a>
+  <a href="https://travis-ci.org/terkelg/prompts">
+    <img src="https://img.shields.io/travis/terkelg/prompts.svg" alt="travis" />
+  </a>
+  <a href="https://npmjs.org/package/prompts">
+    <img src="https://img.shields.io/npm/dm/prompts.svg" alt="downloads" />
+  </a>
+  <!---
+   <a href="https://packagephobia.now.sh/result?p=prompts">
+    <img src="https://packagephobia.now.sh/badge?p=prompts" alt="install size" />
+  </a>
+  --->
+</p>
+
+<p align="center">
+  <b>Lightweight, beautiful and user-friendly interactive prompts</b></br>
+  <sub>>_ Easy to use CLI prompts to enquire users for information▌<sub>
+</p>
+
+<br />
+
+* **Simple**: prompts has [no big dependencies](http://npm.anvaka.com/#/view/2d/prompts) nor is it broken into a [dozen](http://npm.anvaka.com/#/view/2d/inquirer) tiny modules that only work well together.
+* **User friendly**: prompt uses layout and colors to create beautiful cli interfaces.
+* **Promised**: uses promises and `async`/`await`. No callback hell.
+* **Flexible**: all prompts are independent and can be used on their own.
+* **Testable**: provides a way to submit answers programmatically.
+* **Unified**: consistent experience across all prompts.
+
+
+![split](https://github.com/terkelg/prompts/raw/master/media/split.png)
